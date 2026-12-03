@@ -34,7 +34,7 @@
 #define JOB_DISPLAY_ORDER_HOS_GARRISON 3
 //Helios Overnight Services - Crimson Grid Addition - END
 
-#define JOB_DISPLAY_ORDER_BRUJAH 13
+#define JOB_DISPLAY_ORDER_BRUJAH 14 // Crimson Grid Change: Reposition for Jazz Club Servant
 
 #define JOB_DISPLAY_ORDER_KEEPER 6
 
