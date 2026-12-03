@@ -19,7 +19,8 @@
 #define JOB_DISPLAY_ORDER_TRIAD_RED_POLE 3
 #define JOB_DISPLAY_ORDER_TRIAD_BLUE_LANTERNS 4
 
-#define JOB_DISPLAY_ORDER_BRUJAH 13
+#define JOB_DISPLAY_ORDER_JAZZ_SERVANT 13 // Crimson Grid Change: Reposition for Jazz Club Servant
+#define JOB_DISPLAY_ORDER_BRUJAH 14 // Crimson Grid Change: Reposition for Jazz Club Servant
 
 #define JOB_DISPLAY_ORDER_KEEPER 6
 

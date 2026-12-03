@@ -331,6 +331,7 @@ DEFINE_BITFIELD(job_flags, list(
 #define SUPERVISOR_HOS "the Head of Security"
 #define SUPERVISOR_QM "the Quartermaster"
 #define SUPERVISOR_RD "the Research Director"
+#define SUPERVISOR_PRIMOGEN_VENTRUE "the Ventrue Primogen" // CRIMSON ADDITION - Camarilla Jazz Servant
 
 /// Mind traits that should be shared by every head of staff. has to be this way cause byond lists lol
 #define HEAD_OF_STAFF_MIND_TRAITS TRAIT_FAST_TYING, TRAIT_HIGH_VALUE_RANSOM
