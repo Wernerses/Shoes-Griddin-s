@@ -39,8 +39,6 @@
 
 #define JOB_DISPLAY_ORDER_BRUJAH 14 // Crimson Grid Change: Reposition for Jazz Club Servant
 
-#define JOB_DISPLAY_ORDER_JAZZ_SERVANT 13 // Crimson Grid Change: Reposition for Jazz Club Servant
-
 #define JOB_DISPLAY_ORDER_KEEPER 6
 
 #define JOB_DISPLAY_ORDER_CLINIC_LAWYER JOB_DISPLAY_ORDER_CLINICS_DIRECTOR + 0.5 //Between Director and Doctor

@@ -5,3 +5,8 @@
 	contact_networks_pre_init = list(
 		alist(NETWORK_ID = MILLENIUM_TOWER_NETWORK, OUR_ROLE = "Jazz Club Servant", USE_JOB_TITLE = TRUE),
 		)
+
+
+#undef NETWORK_ID
+#undef OUR_ROLE
+#undef USE_JOB_TITLE

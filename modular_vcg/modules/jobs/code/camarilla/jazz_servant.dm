@@ -34,6 +34,7 @@
 
 	known_contacts = list(
 		JOB_TOWERWORK,
+		JOB_JAZZ_SERVANT,
 		JOB_PRIMOGEN_VENTRUE,
 	)
 
