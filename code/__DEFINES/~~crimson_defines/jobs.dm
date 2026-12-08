@@ -4,6 +4,9 @@
 
 #define JOB_CITY_MAILMAN "Mail Officer" // Mail Officer Job - Crimson Grid Addition
 
+// Camarilla
+#define JOB_JAZZ_SERVANT "Jazz Club Servant" // Crimson Grid Change: Adds the Jazz Club Servant
+
 // Triad - Crimson Grid addition
 #define JOB_MOUNTAIN_MASTER "Mountain Master"
 #define JOB_DEPUTY_MOUNTAIN_MASTER "Deputy Mountain Master"
@@ -35,6 +38,8 @@
 //Helios Overnight Services - Crimson Grid Addition - END
 
 #define JOB_DISPLAY_ORDER_BRUJAH 14 // Crimson Grid Change: Reposition for Jazz Club Servant
+
+#define JOB_DISPLAY_ORDER_JAZZ_SERVANT 13 // Crimson Grid Change: Reposition for Jazz Club Servant
 
 #define JOB_DISPLAY_ORDER_KEEPER 6
 

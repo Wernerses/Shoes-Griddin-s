@@ -21,7 +21,7 @@
 		/datum/job_department/camarilla,
 	)
 
-	alt_titles = list(Expand commentComment on line R24Resolved
+	alt_titles = list(
 		JOB_JAZZ_SERVANT,
 		"Waiter",
 		"Servant",
@@ -37,7 +37,7 @@
 		JOB_PRIMOGEN_VENTRUE,
 	)
 
-	allowed_splats = list(SPLAT_KINDRED, SPLAT_GHOUL, SPLAT_KINFOLK, SPLAT_NONE)Expand commentComment on line R40Resolved
+	allowed_splats = list(SPLAT_KINDRED, SPLAT_GHOUL, SPLAT_KINFOLK, SPLAT_NONE)
 	allowed_clans = list(VAMPIRE_CLAN_DAUGHTERS_OF_CACOPHONY, VAMPIRE_CLAN_VENTRUE, VAMPIRE_CLAN_NOSFERATU, VAMPIRE_CLAN_CITY_GANGREL, VAMPIRE_CLAN_TOREADOR, VAMPIRE_CLAN_MALKAVIAN, VAMPIRE_CLAN_DOMINATE_MALKAVIAN, VAMPIRE_CLAN_BANU_HAQIM, VAMPIRE_CLAN_BANU_HAQIM_VIZIER, VAMPIRE_CLAN_LASOMBRA, VAMPIRE_CLAN_KIASYD, VAMPIRE_CLAN_TZIMISCE)
 
 /datum/outfit/job/vampire/jazz_servant
