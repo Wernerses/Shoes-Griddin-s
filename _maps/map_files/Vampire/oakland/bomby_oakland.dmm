@@ -24171,6 +24171,7 @@
 /obj/effect/turf_decal/siding/wood/light{
 	dir = 8
 	},
+/obj/effect/landmark/start/darkpack/camarilla/jazz_servant,
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/jazzclub)
 "eZr" = (
@@ -65018,6 +65019,8 @@
 /area/vtm/interior/house/oakland/ph_8)
 "ocn" = (
 /obj/structure/table/countertop/black,
+/obj/item/clothing/head/utility/chefhat,
+/obj/item/clothing/suit/toggle/chef,
 /turf/open/floor/city/factory,
 /area/vtm/interior/jazzclub)
 "ocr" = (
@@ -76990,8 +76993,9 @@
 /area/vtm)
 "qJp" = (
 /obj/structure/table/countertop/black,
-/obj/item/clothing/suit/toggle/chef,
-/obj/item/clothing/head/utility/chefhat,
+/obj/machinery/chem_dispenser/drinks/fullupgrade{
+	dir = 4
+	},
 /turf/open/floor/city/church,
 /area/vtm/interior/jazzclub)
 "qJq" = (
@@ -79860,6 +79864,7 @@
 	dir = 6
 	},
 /obj/structure/chair/stool/bar/darkpack/black,
+/obj/effect/landmark/start/darkpack/camarilla/jazz_servant,
 /turf/open/floor/plating/granite/black,
 /area/vtm/interior/jazzclub)
 "rrV" = (
@@ -85857,10 +85862,8 @@
 /area/vtm/interior/supply)
 "sIS" = (
 /obj/structure/table/countertop/black,
-/obj/item/kitchen/rollingpin,
-/obj/item/knife/kitchen{
-	pixel_y = 3;
-	pixel_x = -7
+/obj/machinery/chem_dispenser/drinks/beer/fullupgrade{
+	dir = 4
 	},
 /turf/open/floor/city/factory,
 /area/vtm/interior/jazzclub)
@@ -91092,6 +91095,11 @@
 /area/vtm/interior/techshop)
 "tTS" = (
 /obj/structure/table/countertop/black,
+/obj/item/kitchen/rollingpin,
+/obj/item/knife/kitchen{
+	pixel_y = 3;
+	pixel_x = -7
+	},
 /turf/open/floor/city/church,
 /area/vtm/interior/jazzclub)
 "tTU" = (
